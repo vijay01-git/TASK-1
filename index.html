@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Lady - Empowering Women</title>
+    <link rel="icon" type="image/webp" href="image/AI-TITLE-LOGO.webp">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container">
+            <div class="logo-container">
+                <img src="image/AI-TITLE-LOGO.webp" alt="Iron Lady Logo" class="logo-img">
+                <span class="logo-text">Iron Lady</span>
+            </div>
+            <div class="nav-right">
+                <button id="theme-toggle" class="btn-icon">
+                    <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-sun theme-icon-sun">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2" />
+                        <path d="M12 20v2" />
+                        <path d="m4.93 4.93 1.41 1.41" />
+                        <path d="m17.66 17.66 1.41 1.41" />
+                        <path d="M2 12h2" />
+                        <path d="M20 12h2" />
+                        <path d="m6.34 17.66-1.41 1.41" />
+                        <path d="m19.07 4.93-1.41 1.41" />
+                    </svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-moon theme-icon-moon hidden">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Empowering Women <br> <span class="highlight">To Lead & Succeed</span></h1>
+                    <p>Your personal guide to leadership programs, career restarts, and work-life integration. Unlock
+                        your full potential with Iron Lady.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>Leadership Programs</h3>
+                        <p>Comprehensive courses designed to build executive presence and strategic thinking.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Career Restart</h3>
+                        <p>Expert guidance and mentorship for women returning to the workforce after a break.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Mentorship</h3>
+                        <p>Connect with industry leaders and get personalized 1-on-1 coaching.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Iron Lady. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div id="chat-widget" class="chat-widget hidden">
+        <div class="chat-window">
+            <div class="chat-header">
+                <div class="chat-avatar">
+                    <img src="image/AI-girl.jpg" alt="Assistant">
+                </div>
+                <div class="chat-info">
+                    <h3>Iron Lady Assistant</h3>
+                    <p><span class="status-dot"></span> Online</p>
+                </div>
+                <div class="chat-header-actions">
+                    <button id="clear-chat" title="Clear Chat" class="btn-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-trash-2">
+                            <path d="M3 6h18" />
+                            <path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6" />
+                            <path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2" />
+                            <line x1="10" x2="10" y1="11" y2="17" />
+                            <line x1="14" x2="14" y1="11" y2="17" />
+                        </svg>
+                    </button>
+                    <button id="close-chat" class="btn-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-x">
+                            <path d="M18 6 6 18" />
+                            <path d="m6 6 12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will appear here -->
+                <div class="message assistant-message">
+                    <div class="message-content">
+                        Welcome! Unleash your potential. Whether you're seeking leadership roles, returning to work, or
+                        balancing life, I'm here to guide you.
+                    </div>
+                </div>
+            </div>
+            <!-- Typing Indicator -->
+            <div id="typing-indicator" class="message assistant-message hidden">
+                <div class="message-content typing">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-actions" id="quick-actions">
+                    <button class="quick-btn">Leadership Courses</button>
+                    <button class="quick-btn">Career Restart</button>
+                    <button class="quick-btn">Talk to Mentor</button>
+                </div>
+                <form id="chat-form" class="chat-form">
+                    <input type="text" id="chat-input" placeholder="Type your message..." autocomplete="off">
+                    <button type="submit" class="btn-send">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-send-horizontal">
+                            <path d="m3 3 3 9-3 9 19-9Z" />
+                            <path d="M6 12h16" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toggle Button -->
+    <button id="chat-toggle" class="chat-toggle">
+        <img src="image/AI-girl.jpg" alt="Chat" id="toggle-img">
+        <svg id="toggle-close" class="hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" class="lucide lucide-x">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
